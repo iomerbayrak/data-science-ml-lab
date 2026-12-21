@@ -1,0 +1,11 @@
+# Data Science & Machine Learning Lab
+
+Python ile Veri Bilimi, Feature Engineering, Makine Öğrenmesi ve FastAPI tabanlı MLOps uygulama notları.
+
+## İlerleme
+
+- [x] NumPy (`Numpy/1-IntroNumpy.ipynb`, `2-NumpyMatrix.ipynb`, `3-NumpyOperations.ipynb`)
+- [ ] Pandas & Veri Görselleştirme
+- [ ] Feature Engineering
+- [ ] Makine Öğrenmesi (Supervised / Unsupervised)
+- [ ] MLOps & FastAPI
