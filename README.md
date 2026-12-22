@@ -6,6 +6,7 @@ Python ile Veri Bilimi, Feature Engineering, Makine Öğrenmesi ve FastAPI taban
 
 - [x] NumPy (`Numpy/1-IntroNumpy.ipynb`, `2-NumpyMatrix.ipynb`, `3-NumpyOperations.ipynb`)
 - [x] Pandas (`Pandas/4-IntroToPandas.ipynb` ... `Pandas/8-DataFramesApply.ipynb`)
+- [ ] Veri Görselleştirme
 - [ ] Feature Engineering
 - [ ] Makine Öğrenmesi (Supervised / Unsupervised)
 - [ ] MLOps & FastAPI
